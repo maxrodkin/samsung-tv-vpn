@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.key
+*.cookie
+*cookie*.txt
+*client*.json
+*credentials*
+*.jsonl.zstd
+raw-export*/
+private*/
+node_modules/
