@@ -1,0 +1,317 @@
+[
+  {
+    "id": "U001",
+    "source": "available-chat-user-text",
+    "text": "Can we install a VPN client on this TV to connect directly to France, Canal+?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U001"
+  },
+  {
+    "id": "U002",
+    "source": "available-chat-user-text",
+    "text": "I want to install a VPN client on this TV. Look for communities dedicated to this question.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U002"
+  },
+  {
+    "id": "U003",
+    "source": "available-chat-user-text",
+    "text": "We have Codex installed on the local network through a Raspberry Pi. You can access it through the Synthellex plugin. I want you to use it to connect to the TV, install an application on it, and generally control the TV.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U003"
+  },
+  {
+    "id": "U004",
+    "source": "available-chat-user-text",
+    "text": "I don't understand how to enter one, two, three, four, five. I opened Home Apps and tried searching for applications and entering one, two, three, four, five, but it finds nothing with that name.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U004"
+  },
+  {
+    "id": "U005",
+    "source": "available-chat-user-text",
+    "text": "I selected each digit, one, two, three, four, five, and pressed the center of the joystick on the remote.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U005"
+  },
+  {
+    "id": "U006",
+    "source": "available-chat-user-text",
+    "text": "How do I enter the Host PC IP fields using the remote?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U006"
+  },
+  {
+    "id": "U007",
+    "source": "available-chat-user-text",
+    "text": "Done. Check Developer Mode.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U007"
+  },
+  {
+    "id": "U008",
+    "source": "available-chat-user-text",
+    "text": "I rebooted it. Check.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U008"
+  },
+  {
+    "id": "U009",
+    "source": "available-chat-user-text",
+    "text": "What is this SDB port?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U009"
+  },
+  {
+    "id": "U010",
+    "source": "available-chat-user-text",
+    "text": "Set up the connections.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U010"
+  },
+  {
+    "id": "U011",
+    "source": "available-chat-user-text",
+    "text": "Go on, find a VPN client we can install on this TV.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U011"
+  },
+  {
+    "id": "U012",
+    "source": "available-chat-user-text",
+    "text": "Check compatibility. As for the VPN server, we can deploy whatever server is needed on Amazon.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U012"
+  },
+  {
+    "id": "U013",
+    "source": "available-chat-user-text",
+    "text": "Write me a prompt for this task. I'll run it separately.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U013"
+  },
+  {
+    "id": "U014",
+    "source": "available-chat-user-text",
+    "text": "DeepSeek is working for me now, but it asks permission to continue every time. I press allow once, and there is no allow all option. Can you start it in a default mode that lets me choose allow all?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U014"
+  },
+  {
+    "id": "U015",
+    "source": "available-chat-user-text",
+    "text": "Can you create a session where I talk to you here by voice, you pass everything to Harness, and you write its replies here?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U015"
+  },
+  {
+    "id": "U016",
+    "source": "available-chat-user-text",
+    "text": "Yes, let's do it.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U016"
+  },
+  {
+    "id": "U017",
+    "source": "available-chat-user-text",
+    "text": "Look, we already have a chat session where we are installing the VPN.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U017"
+  },
+  {
+    "id": "U018",
+    "source": "available-chat-user-text",
+    "text": "Okay, ask what the problems are, or ask again what I need to do. I'm having trouble getting the Samsung token.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U018"
+  },
+  {
+    "id": "U019",
+    "source": "available-chat-user-text",
+    "text": "The TV is on.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U019"
+  },
+  {
+    "id": "U020",
+    "source": "available-chat-user-text",
+    "text": "I'll try tomorrow. You can tell Harness that.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U020"
+  },
+  {
+    "id": "U021",
+    "source": "available-chat-user-text",
+    "text": "Check the connection to DeepSeek.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U021"
+  },
+  {
+    "id": "U022",
+    "source": "available-chat-user-text",
+    "text": "Tell it that yesterday everything was difficult with that localhost address and then replacing it with its address. Can it simplify the process for me?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U022"
+  },
+  {
+    "id": "U023",
+    "source": "available-chat-user-text",
+    "text": "Have it set up an Nginx reverse proxy on its side so I connect to it and it connects to Samsung.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U023"
+  },
+  {
+    "id": "U024",
+    "source": "available-chat-user-text",
+    "text": "What did it reply? Do you only answer when I ask, or do you forward its answer when it writes to you?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U024"
+  },
+  {
+    "id": "U025",
+    "source": "available-chat-user-text",
+    "text": "Leila opened the address in the browser, but the page is blank.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U025"
+  },
+  {
+    "id": "U026",
+    "source": "available-chat-user-text",
+    "text": "The page opened. It says Remote Browser is ready.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U026"
+  },
+  {
+    "id": "U027",
+    "source": "available-chat-user-text",
+    "text": "It says Signed in. Close this tab and return to the terminal.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U027"
+  },
+  {
+    "id": "U028",
+    "source": "available-chat-user-text",
+    "text": "We can see the VNC screen with noVNC in the middle and a Connect button.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U028"
+  },
+  {
+    "id": "U029",
+    "source": "available-chat-user-text",
+    "text": "Done.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U029"
+  },
+  {
+    "id": "U030",
+    "source": "available-chat-user-text",
+    "text": "Let's deploy the server in America. Check where it is cheaper, probably us-east-1. Launch a suitable EC2 instance with a public IP address. We can probably restrict incoming connections to our local IP address. Don't make the instance too big for this VPN; choose an appropriate size.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U030"
+  },
+  {
+    "id": "U031",
+    "source": "available-chat-user-text",
+    "text": "How can we check that Netflix is now working in America?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U031"
+  },
+  {
+    "id": "U032",
+    "source": "available-chat-user-text",
+    "text": "Let's check it that way. Tell me which film or series is currently available only in America.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U032"
+  },
+  {
+    "id": "U033",
+    "source": "available-chat-user-text",
+    "text": "Yes, Grey's Anatomy is available.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U033"
+  },
+  {
+    "id": "U034",
+    "source": "available-chat-user-text",
+    "text": "How do I turn the VPN on and off on the TV?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U034"
+  },
+  {
+    "id": "U035",
+    "source": "available-chat-user-text",
+    "text": "I disconnected the VPN client. Stop the VPN server so we don't pay for it.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U035"
+  },
+  {
+    "id": "U036",
+    "source": "available-chat-user-text",
+    "text": "Turn on the VPN server.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U036"
+  },
+  {
+    "id": "U037",
+    "source": "available-chat-user-text",
+    "text": "Remind me: how can the TV show its location?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U037"
+  },
+  {
+    "id": "U038",
+    "source": "available-chat-user-text",
+    "text": "I turned on the VPN, but the location is Czechia. Do I need to reboot the TV or something?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U038"
+  },
+  {
+    "id": "U039",
+    "source": "available-chat-user-text",
+    "text": "As I understand it, we can also change the TV home screen or screensaver. What do I need to enable in Vetro?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U039"
+  },
+  {
+    "id": "U040",
+    "source": "available-chat-user-text",
+    "text": "Draw an architecture picture showing how all this works: how you contact DeepSeek, how DeepSeek contacts the TV, what we configured on the TV, which additional application and which ports, and so on. Show the whole setup we achieved to watch Netflix in America.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U040"
+  },
+  {
+    "id": "U041",
+    "source": "available-chat-user-text",
+    "text": "Can you make this into a nice picture that I can publish on Facebook?",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U041"
+  },
+  {
+    "id": "U042",
+    "source": "available-chat-user-text",
+    "text": "I want you to create a new repository in my personal GitHub. Think of a good name and upload all the prompts we gave DeepSeek and all the prompts I gave you. Collect them so people can reproduce our journey.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U042"
+  },
+  {
+    "id": "U043",
+    "source": "available-chat-user-text",
+    "text": "https://github.com/maxrodkin/samsung-tv-vpn",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U043"
+  },
+  {
+    "id": "U044",
+    "source": "available-chat-user-text",
+    "text": "The Raspberry Pi is on.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U044"
+  },
+  {
+    "id": "U045",
+    "source": "available-chat-user-text",
+    "text": "Also remove the name [Pi nickname redacted]. It is just Raspberry.",
+    "translation": true,
+    "original_source": "ru/prompts/user-requests.json#U045"
+  }
+]

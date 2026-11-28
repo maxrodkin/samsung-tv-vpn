@@ -1,11 +1,17 @@
 from PIL import Image,ImageDraw,ImageFont
 from pathlib import Path
 import math
+import argparse
+parser = argparse.ArgumentParser(description="Render the project architecture in Russian or English.")
+parser.add_argument("--lang", choices=("ru", "en"), default="ru")
+args = parser.parse_args()
+LABELS = {'ДОМАШНИЙ ПРОЕКТ / SMART TV': 'HOME PROJECT / SMART TV', 'Как мой Samsung': 'How my Samsung', 'получил IP в США': 'got a US IP address', 'Голос → AI-агент → телевизор → собственный сервер AWS': 'Voice → AI agent → TV → our own AWS server', '01  УПРАВЛЕНИЕ': '01  CONTROL', 'Мои голосовые': 'My voice and', 'и текстовые команды': 'text requests', 'Удалённый запуск': 'Remote commands', 'команд на Raspberry Pi': 'on the Raspberry Pi', 'HTTP API · порт 8080': 'HTTP API · port 8080', 'Настройка через Vetro · HTTP 8099': 'Vetro management · HTTP 8099', '02  ТЕЛЕВИЗОР И VPN': '02  TV AND VPN', 'Установлено прямо на телевизоре': 'Installed directly on the TV', 'Vetro 0.7.1 + root-агент': 'Vetro 0.7.1 + root agent', 'UID 0 · локальный SDB 26101 · 127.0.0.1': 'UID 0 · local SDB 26101 · 127.0.0.1', 'TCP: порт 20081  ·  DNS: порт 20053': 'TCP: port 20081  ·  DNS: port 20053', 'Приложение Netflix': 'Netflix app', 'Запросы и видео идут через VPN': 'Requests and video use the VPN', 'AWS / ВИРДЖИНИЯ, США': 'AWS / VIRGINIA, USA', '2 vCPU · 1 ГБ RAM · 8 ГБ': '2 vCPU · 1 GB RAM · 8 GB', 'Постоянный публичный IP': 'Static public IP', 'Доступ только с домашнего IP': 'Access from home IP only', 'Видит американский IP сервера': "Sees the server's US IP", 'ПРОВЕРЕНО НА ТЕЛЕВИЗОРЕ': 'VERIFIED ON THE TV', 'IP США · рабочие DNS и HTTPS · Grey’s Anatomy в каталоге': "US IP · DNS and HTTPS work · Grey's Anatomy listed", 'Видео: телевизор ↔ AWS ↔ Netflix.': 'Video: TV ↔ AWS ↔ Netflix.', 'Raspberry Pi и AI управляют настройкой, но не передают видеопоток.': 'Raspberry Pi and AI manage setup; they do not carry the video stream.', 'Включение и выключение: Vetro → Shards → TIZY → Connect / Disconnect': 'VPN toggle: Vetro → Shards → TIZY → Connect / Disconnect'}
+def label(text): return LABELS.get(text, text) if args.lang == "en" else text
 W,H,S=1600,1900,2
 im=Image.new('RGB',(W*S,H*S),'#F3F5FA');d=ImageDraw.Draw(im)
 navy='#16243D';muted='#617089';purple='#7358D6';teal='#087F90';orange='#E68A37';red='#E50914'
 def font(n,b=False):return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if b else '')+'.ttf',int(n*S))
-def txt(x,y,t,n=30,c=navy,b=False):d.text((x*S,y*S),t,font=font(n,b),fill=c)
+def txt(x,y,t,n=30,c=navy,b=False):d.text((x*S,y*S),label(t),font=font(n,b),fill=c)
 def box(x,y,w,h,fill='white',outline=None,r=25):d.rounded_rectangle((x*S,y*S,(x+w)*S,(y+h)*S),radius=r*S,fill=fill,outline=outline,width=2*S)
 def line(points,c,width=4):d.line([(x*S,y*S) for x,y in points],fill=c,width=width*S,joint='curve')
 def arrow(points,c,width=5,both=False):
@@ -17,6 +23,7 @@ def arrow(points,c,width=5,both=False):
  head(points[-2],points[-1])
  if both:head(points[1],points[0])
 def pill(x,y,t,c=purple):
+ t=label(t)
  f=font(24,True);w=d.textbbox((0,0),t,font=f)[2]/S+28;box(x,y,w,42,c,r=14);txt(x+14,y+5,t,24,'white',True)
 # header
 pill(70,60,'ДОМАШНИЙ ПРОЕКТ / SMART TV',purple)
@@ -67,4 +74,6 @@ txt(105,1582,'IP США · рабочие DNS и HTTPS · Grey’s Anatomy в к
 txt(75,1695,'Видео: телевизор ↔ AWS ↔ Netflix.',32,teal,True)
 txt(75,1749,'Raspberry Pi и AI управляют настройкой, но не передают видеопоток.',27,muted)
 txt(75,1810,'Включение и выключение: Vetro → Shards → TIZY → Connect / Disconnect',23,muted)
-im.resize((W,H),Image.Resampling.LANCZOS).save(str(Path(__file__).resolve().parents[1] / 'ru' / 'images' / 'architecture.png'))
+output = Path(__file__).resolve().parents[1] / args.lang / "images" / "architecture.png"
+output.parent.mkdir(parents=True, exist_ok=True)
+im.resize((W,H),Image.Resampling.LANCZOS).save(output)

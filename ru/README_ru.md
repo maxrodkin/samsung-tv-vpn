@@ -1,6 +1,6 @@
 # GTA VI на Netflix из Чехии: вечер вайбкодинга с ChatGPT и DeepSeek
 
-[← Выбор языка](../README.md) · [English — готовится](../en/README_en.md)
+[English](../README.md) · [Английская документация](../en/README.md)
 
 **За окном Чехия. На моём Samsung — GTA VI в Netflix через собственный сервер в США. А началось всё с обычной просьбы к ChatGPT.**
 
