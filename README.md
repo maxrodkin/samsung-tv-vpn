@@ -1,6 +1,6 @@
 # GTA VI on Netflix from Czechia: an evening of vibe coding with ChatGPT and DeepSeek
 
-[Русская версия](ru/README_ru.md) · [English documentation](en/README.md)
+[Русская версия](README_ru.md) · [English documentation](en/README.md)
 
 **Outside the window: Czechia. On my Samsung: GTA VI on Netflix, through our own server in the United States. It started with an ordinary request to ChatGPT.**
 
@@ -173,4 +173,4 @@ The repository contains:
 
 Personal network addresses, tokens, keys and device identifiers have been replaced with placeholders. The guide records the tested versions and limitations. Root compatibility depends on the TV model and firmware; Netflix catalogs and its treatment of cloud VPN addresses can change too.
 
-The experiment took place on November 26–28, 2026. We assembled the main working system in an evening; the archive also includes preparatory attempts and next-day checks. English prompt texts are translations; the Russian sources remain in [`ru/`](ru/README_ru.md).
+The experiment took place on November 26–28, 2026. We assembled the main working system in an evening; the archive also includes preparatory attempts and next-day checks. English prompt texts are translations; the Russian sources remain in [`ru/`](ru/).

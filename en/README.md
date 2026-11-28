@@ -1,6 +1,6 @@
 # English documentation
 
-**[Read the full story and see the result →](../README.md)** · [Русская версия](../ru/README_ru.md)
+**[Read the full story and see the result →](../README.md)** · [Русская версия](../README_ru.md)
 
 - [Reproduction guide](docs/reproduce.md)
 - [Architecture and ports](docs/architecture.md)
