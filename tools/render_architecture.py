@@ -67,4 +67,4 @@ txt(105,1582,'IP США · рабочие DNS и HTTPS · Grey’s Anatomy в к
 txt(75,1695,'Видео: телевизор ↔ AWS ↔ Netflix.',32,teal,True)
 txt(75,1749,'Raspberry Pi и AI управляют настройкой, но не передают видеопоток.',27,muted)
 txt(75,1810,'Включение и выключение: Vetro → Shards → TIZY → Connect / Disconnect',23,muted)
-im.resize((W,H),Image.Resampling.LANCZOS).save(str(Path(__file__).with_name('architecture.png')))
+im.resize((W,H),Image.Resampling.LANCZOS).save(str(Path(__file__).resolve().parents[1] / 'images' / 'architecture.png'))
