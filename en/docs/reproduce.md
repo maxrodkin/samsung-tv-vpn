@@ -84,3 +84,20 @@ Two bootstrap issues mattered: a newer CLI renamed the public-key output field, 
 Disconnect in TIZY stops the client, **not EC2**. Stop the instance separately after watching. Elastic IP and EBS remain billable. Eliminating recurring resource costs requires deleting the chargeable resources; we kept them for quick restart.
 
 After starting EC2, check `running`, `systemctl is-active xray` and the port 443 listener. Update the Security Group /32 if the home's public IP changes. Rebooting the TV is not the first troubleshooting step: automatic client reconnection is disabled in this setup.
+
+## 9. Install the standalone TIZY tile
+
+The Samsung Q60A with Tizen 6.0 ran standalone TIZY 0.14.4 with the existing Vetro 0.7.1 local agent. The tile supports the remote's arrows, OK and Back. Raspberry Pi was our installer. The app and Vetro both run on the TV during normal use.
+
+1. Download `TIZY-0.14.4-Universal-install.zip` from the upstream release, check its SHA-256, then extract the WGT. [TIZY v0.14.4 release](https://github.com/mxbforge/tizy/releases/tag/v0.14.4)
+2. On the TV, open **Apps → App Settings** (the gear icon) and enter **12345** with the remote's number pad. Leave Developer Mode enabled. Record the current **Host PC IP**, temporarily enter the installer machine's LAN IP and fully restart the TV.
+3. Use Apps2Samsung to install the extracted WGT with a Samsung certificate valid for the target TV. In this setup Apps2Samsung CLI 3.3.1 reused an existing Public certificate for **TIZY**. Vetro's certificate is handled separately in step 4 above.
+
+   ```bash
+   apps2samsung-cli install ./TIZY-0.14.4-Universal.wgt --tv "$TV_IP" --samsung-cert
+   ```
+
+4. Restore the previous **Host PC IP** (`127.0.0.1` in our setup), fully restart the TV and wait for Vetro's agent to connect. Open **TIZY** and select **Refresh** if it shows **Waiting for root access**. Check Vetro's `/status` for `agent.connected=true` and `agent.uid=0` if the message persists.
+5. Open **TIZY → Servers → Add** and import your existing VLESS profile using a link or a supported QR transfer. The standalone app has its own profile store. In our setup we copied **US-Virginia** on the TV from the Shard's saved settings through the standalone app's local import API and verified it appeared under **Servers**. Keep connection links and credentials out of the repository. [Upstream installation and import guide](https://github.com/mxbforge/tizy/blob/v0.14.4/docs/INSTALLATION.md)
+6. Start EC2, select the server in **Servers**, and press **OK** on the round power button on TIZY's **Home** screen. Check for **Connected**. To verify the public IP and measure throughput, run fast.com in the TV's browser and compare its **Client IP** with the EC2 public IP. TIZY's **Upload** and **Download** cards show current traffic.
+7. Use the same button to disconnect the client and stop EC2 separately when finished. You can remove the earlier **TV VPN** launcher once the standalone tile works. Keep Vetro installed for local root access. If you keep the Shard, leave its VPN disconnected while using the standalone app.

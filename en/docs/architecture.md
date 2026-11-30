@@ -6,6 +6,10 @@ The owner talks to ChatGPT by voice or text. Through SentinelX, ChatGPT runs scr
 
 Harness manages the TV through Vetro's API. Initial installation used SDB from the Pi. After installing Vetro and changing Host PC IP to `127.0.0.1`, root access runs locally on the TV. External SDB access closed in our setup; this is an observation about the tested configuration.
 
+## Control with the TV remote
+
+The daily control path is **remote → TIZY → local Vetro agent → Xray on the TV**. We used the Pi to install the TIZY WGT and transfer the profile. The standalone app and Vetro Shard have separate profile stores. EC2 start and stop remain separate operations. [Installation and setup](reproduce.md#9-install-the-standalone-tizy-tile)
+
 ## Traffic path
 
 Netflix on TV → TIZY TCP/DNS rules → Xray on TV → VLESS / Reality / Vision over TCP 443 → Xray on EC2 → internet. The returning video stream follows the reverse path. The Pi is not a video router.
@@ -15,8 +19,8 @@ Netflix on TV → TIZY TCP/DNS rules → Xray on TV → VLESS / Reality / Vision
 | DeepSeek Harness on Pi | HTTP 8080 | Sessions and relay API; authorization required |
 | Vetro on TV | HTTP 8099 | LAN dashboard and management |
 | SDB on TV | TCP 26101 | Installation, then local root connection |
-| TIZY on TV | 20081 | Local TCP interception |
-| TIZY on TV | 20053 | Local DNS resolver; port 53 is redirected here |
+| TIZY Shard on TV | 20081 | Local TCP interception |
+| TIZY Shard on TV | 20053 | Local DNS resolver; port 53 is redirected here |
 | Xray on EC2 | TCP 443 | Encrypted client connection |
 | AWS Systems Manager | Outbound HTTPS | EC2 management without inbound SSH |
 | Temporary noVNC | HTTPS/WSS 8443 | Manual Samsung sign-in; closed afterward |

@@ -12,6 +12,10 @@
 | Blank noVNC page | The listener root initially did not open the UI; added a redirect to vnc.html and checked JS/WSS |
 | noVNC showed a Connect button | Connect to the remote screen first, then interact with Samsung's page |
 | Vetro responded but agent=false | Change Host PC IP from the Pi address to 127.0.0.1 and fully reboot |
+| The TV VPN launcher scrolls but the remote cannot select Vetro buttons | Use the standalone TIZY app, which supports arrows and OK |
+| TIZY shows Waiting for root access | Restore the working Host PC IP, fully restart, then check that the local Vetro agent is connected |
+| The standalone TIZY server list is empty | Import the existing profile into the standalone app's own store |
+| Upload and Download are low while idle | These are live traffic rates. Measure throughput with fast.com on the TV |
 | Xray installed on the TV | Without a server profile, a working tunnel was still unproven |
 | EC2 existed but bootstrap failed | The x25519 parser missed a renamed output field; fixed it and rechecked |
 | Stopping the server | Compute charges stop; EBS and Elastic IP charges continue |

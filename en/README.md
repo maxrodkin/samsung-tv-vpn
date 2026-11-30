@@ -3,6 +3,7 @@
 **[Read the full story and see the result →](../README.md)** · [Русская версия](../README_ru.md)
 
 - [Reproduction guide](docs/reproduce.md)
+- [Install the standalone TIZY tile](docs/reproduce.md#9-install-the-standalone-tizy-tile)
 - [Architecture and ports](docs/architecture.md)
 - [Failures and fixes](docs/lessons.md)
 - [Sources and translation notes](docs/provenance.md)

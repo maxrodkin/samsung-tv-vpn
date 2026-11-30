@@ -101,6 +101,12 @@ We imported the profile into TIZY. Two services queried from the TV returned our
 
 Raspberry Pi does not carry the video stream: **TV ↔ AWS ↔ Netflix** is the data path. The AI agents and Raspberry Pi handle management.
 
+## New on the TV: a TIZY tile you can use with the remote
+
+We installed the standalone **TIZY 0.14.4** app on the Samsung Q60A and copied the existing **US-Virginia** profile from the Vetro Shard. Now you can open **TIZY** from the Samsung Home bar, select **US-Virginia** under **Servers**, and press **OK** on the round power button on TIZY's **Home** screen to connect or disconnect. We confirmed the new app showed **Connected** with the existing profile.
+
+The app uses Vetro on the TV itself. We used Raspberry Pi for installation and profile transfer. Day-to-day control uses the TV remote, and the AWS server still starts and stops separately. Once the TIZY tile is set up, the earlier **TV VPN** launcher can be removed. Keep **Vetro** installed. [Setup and migration instructions](en/docs/reproduce.md#9-install-the-standalone-tizy-tile)
+
 ## The result
 
 The TV acquired a US public IP. **Grey's Anatomy**, our chosen comparison between the US and Czech catalogs, appeared in Netflix.
@@ -125,7 +131,7 @@ The tunnel, DNS and HTTPS were verified technically. Later, the owner supplied p
 
 *Vetro on the phone: TIZY is connected to **US-Virginia**, using **VLESS · TCP · REALITY**, with a displayed Ping of **115 ms**. IP addresses are covered in the technical images; measurements are unchanged.*
 
-Turning the client on and off is now:
+The original phone-based controls are still available through Vetro:
 
 **Vetro → Shards → TIZY → Connect / Disconnect.**
 
@@ -173,4 +179,4 @@ The repository contains:
 
 Personal network addresses, tokens, keys and device identifiers have been replaced with placeholders. The guide records the tested versions and limitations. Root compatibility depends on the TV model and firmware; Netflix catalogs and its treatment of cloud VPN addresses can change too.
 
-The experiment took place on November 26–28, 2026. We assembled the main working system in an evening; the archive also includes preparatory attempts and next-day checks. English prompt texts are translations; the Russian sources remain in [`ru/`](ru/).
+The original experiment took place on November 26–28, 2026. We added the standalone TIZY tile on November 30. We assembled the main working system in an evening; the archive also includes preparatory attempts and next-day checks. English prompt texts are translations; the Russian sources remain in [`ru/`](ru/).
